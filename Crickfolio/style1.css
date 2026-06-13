@@ -1,0 +1,327 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+
+}
+body{
+        background-color: black;
+
+}
+nav{
+        position: fixed;
+        overflow: hidden;
+        top: 0;
+        width: 100%;
+}
+.navbar{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+}
+.menu{
+    margin-right: 90px;
+}
+.menu li {
+    font-style: none;
+    display: inline-block;
+        margin: 15px 8px 4px;
+        padding: 8px;
+        font-size: 16px;
+        font-family: "Poppins", sans-serif;
+
+
+}
+.menu a{
+    color: white;
+}
+.menu a:hover{
+    color: #FFC107;
+    border-bottom: 2px solid  #FFC107;
+
+}
+.logo{
+    margin: 19px 4px 4px 80px;
+    padding: 8px;
+    
+}
+.logo a{
+    color: white;
+     font-family: "Poppins", sans-serif;
+     font-weight: 700; 
+     font-size: 30px;
+
+}
+.hero{
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90vh;
+    
+    background: black;
+}
+.left{
+    max-width: 600px;
+    margin-left: 8%;
+}
+.right .logo{
+    width: 260px;
+    margin-right: 200px;
+}
+.hello{
+         font-family: "Poppins", sans-serif;
+         color: rgb(255, 206, 72);
+         font-size: 16px;
+
+}
+span{
+    color: rgb(255, 206, 72) ;
+}
+.pk{
+    color: green;
+}
+.para{
+       font-family: "Poppins", sans-serif;
+       color:rgb(232, 229, 229);
+       font-size: 50px;
+       font-weight : 700;
+       letter-spacing: -1px;
+}
+.role{
+     font-family: "Poppins", sans-serif;
+         color: #FFC107;
+         font-size: 20px;
+}
+.button{
+    margin-top: 20px;
+}
+.bg-btn {
+    font-family: "Poppins", sans-serif;
+    padding: 10px 25px;
+    background-color:  #FFC107;
+    border-radius:25px;
+    font-weight: 800;
+    font-size: 16px;
+    border: none;
+        border: 3px solid #FFC107;
+
+}
+.border-btn{
+     font-family: "Poppins", sans-serif;
+    padding: 10px 25px;
+    border-radius:25px;
+    font-weight: 700;
+    font-size: 16px;
+    border: 3px solid white;
+    background:none;
+    color:rgb(249, 251, 252);
+}
+/* ------------------- */
+.container{
+    background-color: black;
+    align-items: center;
+    margin-top: 90px;
+    display: flex;
+}
+.circle-logo img{
+    width: 250px;
+}
+.leftdata{
+        margin-left:8%;
+        color: #999999;
+    display: flex;
+    font-size: 18px;
+    align-items: center;
+    /* width: 800px; */
+}
+.leftdata .data{
+    margin: 10px;
+}
+.info{
+        margin: 15px;
+
+}
+.data{
+    display: flex;
+    flex-direction: column;
+}
+.rightdata{
+    /* margin-left:7%; */
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+}
+.aboutme{
+    font-size: 50px;
+    color: white;
+    font-weight: 900;
+}
+.rightdata p{
+    margin-top: 30px;
+    margin-right: 90px;
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 500;
+    color: #999999;
+}
+.bullets{
+    display: flex;
+    flex-direction: column; 
+    margin-top: 30px;
+    margin-right: 90px;
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 500;
+    color: #999999;
+
+}
+.match{
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+.th{
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    margin-right: 20px;
+}
+/* ------------------------- */
+.resume{
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+.card-container{
+    display: flex;
+justify-content: center;  
+  align-items: stretch;
+  gap: 30px;
+  margin: 0 auto;
+}
+.card{
+    display: flex;
+        flex-direction: column;
+
+    color: rgb(236, 227, 227);
+    background-color: #1A1A1A;
+    width: 350px;
+    padding: 30px;
+    text-align: left;
+    border-radius: 9px;
+}
+.yellow-hd{
+    color: #FFC107;
+    font-size: 30px;
+    font-weight: 700;
+}
+.format{
+    color: white;
+        font-size: 30px;
+        margin-bottom: 20px;
+}
+.card p, li{
+    line-height: 1.6;
+    font-size: 1rem;
+    padding-left: 20px;
+        color: #999999;
+        margin-bottom: 15px;
+
+}
+.title{
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 600;
+    /* margin-bottom: 40px; */
+    margin: 10px auto 40px auto;
+    text-align: center;
+    letter-spacing: 1px;
+}
+.line{
+    border: none;
+    height: 2px;
+
+    background-color: #FFC107;
+    max-width: 1200px;
+    margin: 10px auto 40px auto;
+}
+.card li{
+            color: #999999;
+
+    line-height: 1.6;
+    font-size: 1rem;
+    padding-left: 20px;
+}
+/* ____________________________ */
+.records{
+    /* margin-top: 70px; */
+    margin: 70px auto;
+    justify-self: center;
+    
+}
+.recordcontainer{
+    display: flex;
+    gap: 30px;
+    margin: 0 auto;
+}
+.box{
+    width: 350px; 
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    cursor: pointer;
+}
+.image{
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: black;
+    border-radius: 4px;
+}
+.cardimage{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.textcontent{
+    color: rgb(236, 227, 227);
+   
+} 
+footer{
+    color: aliceblue;
+height: 300px;  
+margin-top: 50px;
+
+}
+.contain{
+     display: flex;
+    align-items: center;
+    justify-content: center; 
+    flex-direction: column;   
+
+}
+.contact{
+    margin-top: 50px;
+    justify-content: center;
+   
+    gap: 10px;
+}
+.contact p{
+    font-size: 35px;
+    font-weight: 450;
+}
+.copyright{
+    text-align: center;
+    /* margin: 90px auto 0 auto; */
+    margin: 110px auto 0 auto;
+    width: 600px;
+    padding: 5px 2px 5px 2px;
+text-align: center;
+background-color: #2b2b2b;
+border: 2px solid #2b2b2b;
+border-radius: 20px;}
